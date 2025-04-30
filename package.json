@@ -8,12 +8,14 @@
     "upload": "ts-node uploadMetadata.ts",
     "createCm": "ts-node createCandyMachine.ts",
     "updateCm": "ts-node updateCandyMachine.ts",
+    "createCNft": "ts-node createCNft.ts",
     "insertItems": "ts-node insertItems.ts",
     "mint": "ts-node mint.ts",
     "createCollection": "ts-node createCollection.ts"
   },
   "dependencies": {
     "@metaplex-foundation/js": "^0.20.1",
+    "@metaplex-foundation/mpl-bubblegum": "^4.4.0",
     "@metaplex-foundation/mpl-candy-machine": "^6.0.0-alpha.20",
     "@metaplex-foundation/mpl-core": "^1.2.0",
     "@metaplex-foundation/mpl-inscription": "^0.8.1",
@@ -22,6 +24,7 @@
     "@metaplex-foundation/umi": "^1.0.0",
     "@metaplex-foundation/umi-bundle-defaults": "^1.0.0",
     "@metaplex-foundation/umi-signer-wallet-adapters": "^1.0.0",
+    "@metaplex-foundation/umi-uploader-irys": "^1.2.0",
     "@pinata/sdk": "^2.1.0",
     "@solana/web3.js": "^1.98.0",
     "bs58": "^6.0.0",

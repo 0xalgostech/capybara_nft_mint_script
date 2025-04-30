@@ -49,3 +49,8 @@ export const URIS = [
   "QmbMjKi2BnXbd3wMmjqdBrM4J9hvgHf4eobk78FqH4TM5A",
   "QmThgGTCtcdkzYN5YBaD6bFRLQkUuSuFfvPLYKXcicoEEt",
 ];
+
+export async function sleep(ms: number) {
+  console.log(new Date().toLocaleString(), "sleepTime", ms);
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
